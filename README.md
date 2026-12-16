@@ -13,7 +13,7 @@ A voice assistant for Linux that listens, talks back, remembers facts about you 
 ## Setup
 ```bash
 sudo apt install python3-venv python3-dev portaudio19-dev flac mpg123 build-essential
-git clone https://github.com/YOUR_USERNAME/mitra-assistant.git
+git clone https://github.com/anujjhere/mitra-assistant.git
 cd mitra-assistant
 python3 -m venv .venv
 source .venv/bin/activate
