@@ -1,0 +1,6 @@
+SpeechRecognition
+pyaudio
+edge-tts
+google-genai
+python-dotenv
+ddgs
